@@ -1,0 +1,50 @@
+# One row per programme item of eCAS. Read by tools/import_items.py. edition: the year.
+edition	kind	title	people	source
+2016	paper	Adaptive Task Reallocation for Airborne Sensor Sharing	Jacob Beal#42/1953;Kyle Usbeck#10/5021;Joseph P. Loyall#20/3261;Mason Rowe#199/3924;James M. Metzler#23/5635	dblp:conf/saso/BealULRM16
+2016	paper	Voices of Justice: Finding Consensus in the Multitude of Claims	David Burth Kurka#162/0047;Jeremy Pitt#p/JeremyVPitt	dblp:conf/saso/KurkaP16a
+2016	paper	Self-Organising Error Detection and Correction in Open Multi-agent Systems	Mark Zolotas#199/3868;Jeremy Pitt#p/JeremyVPitt	dblp:conf/saso/ZolotasP16
+2016	paper	Combining Self-Organisation and Autonomic Computing in CASs with Aggregate-MAPE	Mirko Viroli#v/MirkoViroli;Antonio Bucchiarone#78/616;Danilo Pianini#35/9084;Jacob Beal#42/1953	dblp:conf/saso/ViroliBPB16
+2016	paper	Run-Time Management of Computation Domains in Field Calculus	Giorgio Audrito#135/6306;Ferruccio Damiani#19/4742;Mirko Viroli#v/MirkoViroli;Roberto Casadei#183/5159	dblp:conf/saso/AudritoDVC16
+2016	paper	F-Calculus: A Universal Programming Language of Self-Stabilizing Computational Fields	Yuichi Nishiwaki#199/3930	dblp:conf/saso/Nishiwaki16
+2016	paper	Towards Self-Organizing Swarms of Reconfigurable Self-Aware Robots	Oliver Kosak#170/3536;Constantin Wanninger#199/3935;Andreas Angerer#96/298;Alwin Hoffmann#52/6384;Alexander Schiendorfer#138/0648;Hella Seebach#222/0440	dblp:conf/saso/KosakWAHSS16
+2016	paper	From Institutions to Code: Towards Automated Generation of Smart Contracts	Christopher Frantz#55/10462;Mariusz Nowostawski#37/5059	dblp:conf/saso/FrantzN16
+2017	paper	Error in Self-Stabilizing Spanning-Tree Estimation of Collective State	Yuanqiu Mo#207/3486;Jacob Beal#42/1953;Soura Dasgupta#05/6373	dblp:conf/saso/MoBD17
+2017	paper	Model-Driven Engineering of Decentralized Control in Cyber-Physical Systems	Mirko D'Angelo#167/6093;Mauro Caporuscio#c/MauroCaporuscio;Annalisa Napolitano#207/3515	dblp:conf/saso/DAngeloCN17
+2017	paper	Parameterisation and Optimisation Patterns for MAPE-K Feedback Loops	Verena Klös#131/6308;Thomas Göthel#89/7450;Sabine Glesner#14/3640	dblp:conf/saso/KlosGG17
+2017	paper	Towards a Domain Specific Language for Engineering Collective Adaptive Systems	Antonio Bucchiarone#78/616;Antonio Cicchetti#28/2455;Martina De Sanctis#121/1954	dblp:conf/saso/BucchiaroneCS17
+2017	paper	Towards a Foundational API for Resilient Distributed Systems Design	Matteo Francia#149/9199;Danilo Pianini#35/9084;Jacob Beal#42/1953;Mirko Viroli#v/MirkoViroli	dblp:conf/saso/FranciaPBV17
+2017	paper	The Principled Violation of Policy: Norm Flexibilization in Open Self-Organising Systems	David Burth Kurka#162/0047;Jeremy Pitt#p/JeremyVPitt	dblp:conf/saso/KurkaP17
+2017	paper	RoleDiSCo: A Middleware Architecture and Implementation for Coordinated On-Demand Composition of Smart Service Systems in Decentralized Environments	Markus Wutzler#183/1303;Thomas Springer#41/5584;Alexander Schill#51/3949	dblp:conf/saso/WutzlerSS17
+2017	paper	For Flux Sake: The Confluence of Socially- and Biologically-Inspired Computing for Engineering Change in Open Systems	Jeremy Pitt#p/JeremyVPitt;Emma Hart#95/3951	dblp:conf/saso/PittH17
+2017	paper	Configuration Management for QoS Adaptation in Multi-Vehicle Cruise Control Systems	Arun Adiththan#126/2506;Kaliappa Ravindran#31/5408	dblp:conf/saso/AdiththanR17
+2018	paper	Collective Abstractions and Platforms for Large-Scale Self-Adaptive IoT	Roberto Casadei#183/5159;Mirko Viroli#v/MirkoViroli	dblp:conf/saso/CasadeiV18
+2018	paper	An Aggregate Computing Approach to Self-Stabilizing Leader Election	Yuanqiu Mo#207/3486;Jacob Beal#42/1953;Soura Dasgupta#05/6373	dblp:conf/saso/MoBD18
+2018	paper	SA-Chord: A Self-Adaptive P2P Overlay Network	Mirko D'Angelo#167/6093;Mauro Caporuscio#c/MauroCaporuscio	dblp:conf/saso/DAngeloC18
+2018	paper	Self-Reconfiguration of Shipboard Power Systems	Luca Sabatucci#91/3702;Massimo Cossentino#23/5803;Giada De Simone#202/0689;Salvatore Lopes#61/7039	dblp:conf/saso/SabatucciCSL18
+2018	paper	Improved Reverse Mapping for Controlling Swarms by Visual Demonstration	Karan Kumar Budhraja#124/3735;Tim Oates#34/3824	dblp:conf/saso/BudhrajaO18
+2018	paper	Relevant Expertise Aggregation for Policy Selection in Collective Adaptive Systems	Jeremy Pitt#p/JeremyVPitt;Rui P. Cardoso#228/8576;Emma Hart#95/3951;Josiah Ober#207/3505	dblp:conf/saso/PittCHO18
+2019	paper	Evaluating the Impact of Design Constraints on Expected System Performance	Ian Riley#193/1050;Rose F. Gamble#25/2193	dblp:conf/saso/RileyG19
+2019	paper	Learning and Sharing for Improved k-Coverage in Smart Camera Networks	Arezoo Vejdanparast#122/0435;Peter R. Lewis#24/4480	dblp:conf/saso/VejdanparastL19
+2019	paper	Security in Collective Adaptive Systems: A Roadmap	Danilo Pianini#35/9084;Roberto Casadei#183/5159;Mirko Viroli#v/MirkoViroli	dblp:conf/saso/PianiniCV19
+2019	paper	On Context-Orientation in Aggregate Programming	Roberto Casadei#183/5159;Danilo Pianini#35/9084;Guido Salvaneschi#14/7915;Mirko Viroli#v/MirkoViroli	dblp:conf/saso/CasadeiPSV19
+2019	paper	A Framework for Self-Adaptive Dispersal of Computing Services	Aaron Paulos#77/9714;Soura Dasgupta#05/6373;Jacob Beal#42/1953;Yuanqiu Mo#207/3486;Khoi D. Hoang#180/1403;Lyles J. Bryan#03/4762;Partha P. Pal#p/ParthaPratimPal;Richard E. Schantz#49/617;Jon Schewe#178/7741;Ramesh K. Sitaraman#s/RameshKSitaraman;Alexander Wald#246/9535;Christabel Wayllace#183/0965;William Yeoh#97/4283-1	dblp:conf/saso/PaulosDBMHBPSSS19
+2019	paper	Ensemble Programming for Multipotent Systems	Oliver Kosak#170/3536;Felix Bohn#246/9551;Felix Keller#246/9556;Hella Ponsar#222/0440;Wolfgang Reif#r/WolfgangReif	dblp:conf/saso/KosakBKPR19
+2019	paper	An Automated Approach to Management of a Collection of Autonomic Systems	Thomas J. Glazier#162/1443;David Garlan#01/2201	dblp:conf/saso/GlazierG19
+2020	paper	Learning to Learn in Collective Adaptive Systems: Mining Design Patterns for Data-driven Reasoning	Mirko D'Angelo#167/6093;Sona Ghahremani#191/3171;Simos Gerasimou#117/6142;Johannes Grohmann#204/3835;Ingrid Nunes#48/5352;Sven Tomforde#58/3801;Evangelos Pournaras#32/3755	dblp:conf/acsos/DAngeloGGGNTP20
+2020	paper	Improving Collection Dynamics by Monotonic Filtering	Hunza Zainab#277/0297;Giorgio Audrito#135/6306;Soura Dasgupta#05/6373;Jacob Beal#42/1953	dblp:conf/acsos/ZainabADB20
+2020	paper	Language Abstractions and Techniques for Developing Collective Adaptive Systems Using Context-oriented Programming	Nicolás Cardozo#57/9170;Ivana Dusparic#77/723	dblp:conf/acsos/CardozoD20
+2020	paper	Collective Adaptive Systems as Coordination Media: The Case of Tuples in Space-Time	Roberto Casadei#183/5159;Mirko Viroli#v/MirkoViroli;Alessandro Ricci#26/6718	dblp:conf/acsos/CasadeiVR20
+2020	paper	Run-time and Collective Adaptation of Gameful Systems	Antonio Bucchiarone#78/616;Nelly Bencomo#96/6687;Enrica Loria#228/5997;Annapaola Marconi#84/4043;Antonio Cicchetti#28/2455	dblp:conf/acsos/BucchiaroneBLMC20
+2021	paper	A Logic-based Multiagent Product Configuration Model	Emad Eldeen Elakehal#92/10502;Joost Vennekens#01/5707	dblp:conf/acsos/ElakehalV21
+2021	paper	Combining Central Control with Collective Adaptive Systems	Christian Kröher#77/9989;Klaus Schmid#29/310;Simon Paasche#307/4776;Christian Sauer#307/4836	dblp:conf/acsos/KroherSPS21
+2021	paper	Distributed Constraint Optimization for Task Allocation in Self-Adaptive Manufacturing Systems	Joseph Hirsch#277/0304;Martin Neumayer#277/0292;Hella Ponsar#222/0440;Oliver Kosak#170/3536;Wolfgang Reif#r/WolfgangReif	dblp:conf/acsos/HirschNPKR21
+2021	paper	Effect of Monotonic Filtering on Graph Collection Dynamics	Hunza Zainab#277/0297;Giorgio Audrito#135/6306;Soura Dasgupta#05/6373;Jacob Beal#42/1953	dblp:conf/acsos/ZainabADB21
+2021	paper	Employing Stochastic Multiplayer Games to Support Self-Organization over Ad Hoc Networks	Ian Riley#193/1050;Rose F. Gamble#25/2193	dblp:conf/acsos/RileyG21
+2021	paper	Fostering resilient execution of multi-agent plans through self-organisation	Giorgio Audrito#135/6306;Roberto Casadei#183/5159;Gianluca Torta#41/3800	dblp:conf/acsos/AudritoCT21
+2021	paper	Interactive Methodology to Iteratively Add Functionality to Swarm Programs	Daniel Palmer#223/8084;Ryan Houghtaling#307/4618;Marc Kirschenbaum#71/4306;Morgan Might#307/4754	dblp:conf/acsos/PalmerHKM21
+2021	paper	Performance Comparison of Simple Reflex Agents Using Stigmergy with Model-Based Agents in Self-Organizing Transportation	Sebastian Schmid#66/10629-1;Daniel Schraudner#278/2491;Andreas Harth#h/AndreasHarth	dblp:conf/acsos/SchmidSH21
+2021	paper	Towards Pulverised Architectures for Collective Adaptive Systems through Multi-Tier Programming	Gianluca Aguzzi#294/4314;Roberto Casadei#183/5159;Danilo Pianini#35/9084;Guido Salvaneschi#14/7915;Mirko Viroli#v/MirkoViroli	dblp:conf/acsos/AguzziCPSV21
+2021	paper	Work With What You've Got: An Approach for Resource-Driven Adaptation	Paul A. Akiki#50/10488;Andrea Zisman#91/3835;Amel Bennaceur#48/2068	dblp:conf/acsos/AkikiZB21
+2022	keynote	Autonomy and Ethics of Decisions: a user-driven perspective	Paola Inverardi#i/PaolaInverardi	https://sissy.telecom-paristech.fr/2022/program.htm
+2022	paper	Engineering Collective Adaptive Systems with CASSim	Ian Riley#193/1050;Rose F. Gamble#25/2193	dblp:conf/acsos/RileyG22
+2022	paper	YODA: Yet anOther agent Description lAnguage	Nicola Del Giudice#221/2813-2;Michele Loreti#l/MicheleLoreti	dblp:conf/acsos/GiudiceL22

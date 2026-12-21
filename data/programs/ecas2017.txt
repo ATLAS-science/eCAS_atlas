@@ -1,0 +1,13 @@
+# eCAS 2017 (2nd eCAS), held with SASO 2017
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Error in Self-Stabilizing Spanning-Tree Estimation of Collective State | Yuanqiu Mo {Yuanqiu Mo Dblpcahxdeig}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Soura Dasgupta {Soura Dasgupta Dblpafxgdhd}
+Model-Driven Engineering of Decentralized Control in Cyber-Physical Systems | Mirko D'Angelo {Mirko D'Angelo Dblpbghxgajd}; Mauro Caporuscio {Mauro Caporuscio Dblpcxmaurocaporuscio}; Annalisa Napolitano {Annalisa Napolitano Dblpcahxdfbf}
+Parameterisation and Optimisation Patterns for MAPE-K Feedback Loops | Verena Klös {Verena Klös Dblpbdbxgdai}; Thomas Göthel {Thomas Göthel Dblpijxhefa}; Sabine Glesner {Sabine Glesner Dblpbexdgea}
+Towards a Domain Specific Language for Engineering Collective Adaptive Systems | Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}; Antonio Cicchetti {Antonio Cicchetti Dblpcixceff}; Martina De Sanctis {Martina De Sanctis Dblpbcbxbjfe}
+Towards a Foundational API for Resilient Distributed Systems Design | Matteo Francia {Matteo Francia Dblpbejxjbjj}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+The Principled Violation of Policy: Norm Flexibilization in Open Self-Organising Systems | David Burth Kurka {David Burth Kurka Dblpbgcxaaeh}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+RoleDiSCo: A Middleware Architecture and Implementation for Coordinated On-Demand Composition of Smart Service Systems in Decentralized Environments | Markus Wutzler {Markus Wutzler Dblpbidxbdad}; Thomas Springer {Thomas Springer Dblpebxffie}; Alexander Schill {Alexander Schill Dblpfbxdjej}
+For Flux Sake: The Confluence of Socially- and Biologically-Inspired Computing for Engineering Change in Open Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Emma Hart {Emma Hart Dblpjfxdjfb}
+Configuration Management for QoS Adaptation in Multi-Vehicle Cruise Control Systems | Arun Adiththan {Arun Adiththan Dblpbcgxcfag}; Kaliappa Ravindran {Kaliappa Ravindran Dblpdbxfeai}

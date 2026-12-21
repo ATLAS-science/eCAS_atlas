@@ -1,0 +1,21 @@
+# Settings of the eCAS atlas. Read by tools/build_atlas.py.
+id: ecas
+short: "eCAS"
+name: "International Workshop on Engineering Collective Adaptive Systems"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/eCAS_atlas
+site: https://zebozebo702.github.io/eCAS_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at eCAS, the International Workshop on Engineering Collective Adaptive Systems:
+  a workshop on building large groups of devices, robots or people that adapt together. It began in 2016 with SASO in Augsburg, met with SASO again in 2017, and from 2018 to 2022 with ICAC and its successor ACSOS.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the keynotes of most years, the sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

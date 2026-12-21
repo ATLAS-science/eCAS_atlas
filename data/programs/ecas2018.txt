@@ -1,0 +1,10 @@
+# eCAS 2018 (3rd eCAS), held with ACSOS (ICAC) 2018
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Collective Abstractions and Platforms for Large-Scale Self-Adaptive IoT | Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+An Aggregate Computing Approach to Self-Stabilizing Leader Election | Yuanqiu Mo {Yuanqiu Mo Dblpcahxdeig}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Soura Dasgupta {Soura Dasgupta Dblpafxgdhd}
+SA-Chord: A Self-Adaptive P2P Overlay Network | Mirko D'Angelo {Mirko D'Angelo Dblpbghxgajd}; Mauro Caporuscio {Mauro Caporuscio Dblpcxmaurocaporuscio}
+Self-Reconfiguration of Shipboard Power Systems | Luca Sabatucci {Luca Sabatucci Dblpjbxdhac}; Massimo Cossentino {Massimo Cossentino Dblpcdxfiad}; Giada De Simone {Giada De Simone Dblpcacxagij}; Salvatore Lopes {Salvatore Lopes Dblpgbxhadj}
+Improved Reverse Mapping for Controlling Swarms by Visual Demonstration | Karan Kumar Budhraja {Karan Kumar Budhraja Dblpbcexdhdf}; Tim Oates {Tim Oates Dblpdexdice}
+Relevant Expertise Aggregation for Policy Selection in Collective Adaptive Systems | Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}; Rui P. Cardoso {Rui P. Cardoso Dblpccixifhg}; Emma Hart {Emma Hart Dblpjfxdjfb}; Josiah Ober {Josiah Ober Dblpcahxdfaf}

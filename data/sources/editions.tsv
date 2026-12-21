@@ -1,0 +1,9 @@
+# One row per edition of eCAS. Read by tools/import_items.py. host: the conference it met with (empty = on its own).
+n	year	own_number	host	dates	place	web
+1	2016	1	saso	September 12-16, 2016	Augsburg, Germany	https://ieeexplore.ieee.org/xpl/conhome/7784661/proceeding
+2	2017	2	saso	September 18-22, 2017	Tucson, AZ, USA	https://ieeexplore.ieee.org/xpl/conhome/8063634/proceeding
+3	2018	3	icac	September 3-7, 2018	Trento, Italy	https://ieeexplore.ieee.org/xpl/conhome/8598461/proceeding
+4	2019	4	icac	June 16-20, 2019	Umeå, Sweden	https://ieeexplore.ieee.org/xpl/conhome/8785421/proceeding
+5	2020	5	icac	August 17-21, 2020	online (planned in Washington, DC, USA)	https://ieeexplore.ieee.org/xpl/conhome/9190002/proceeding
+6	2021	6	icac	September 27 - October 1, 2021	online (planned in Washington, DC, USA)	https://doi.org/10.1109/ACSOS-C52956.2021
+7	2022	7	icac	September 19-23, 2022	online	https://doi.org/10.1109/ACSOS-C56246.2022

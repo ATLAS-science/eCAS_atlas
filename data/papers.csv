@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,programme
+1,2016,paper,Adaptive Task Reallocation for Airborne Sensor Sharing,Jacob Beal; Kyle Usbeck; Joseph P. Loyall; Mason Rowe; James M. Metzler,,ecas2016.txt
+1,2016,paper,Voices of Justice: Finding Consensus in the Multitude of Claims,David Burth Kurka; Jeremy Pitt,,ecas2016.txt
+1,2016,paper,Self-Organising Error Detection and Correction in Open Multi-agent Systems,Mark Zolotas; Jeremy Pitt,,ecas2016.txt
+1,2016,paper,Combining Self-Organisation and Autonomic Computing in CASs with Aggregate-MAPE,Mirko Viroli; Antonio Bucchiarone; Danilo Pianini; Jacob Beal,,ecas2016.txt
+1,2016,paper,Run-Time Management of Computation Domains in Field Calculus,Giorgio Audrito; Ferruccio Damiani; Mirko Viroli; Roberto Casadei,,ecas2016.txt
+1,2016,paper,F-Calculus: A Universal Programming Language of Self-Stabilizing Computational Fields,Yuichi Nishiwaki,,ecas2016.txt
+1,2016,paper,Towards Self-Organizing Swarms of Reconfigurable Self-Aware Robots,Oliver Kosak; Constantin Wanninger; Andreas Angerer; Alwin Hoffmann; Alexander Schiendorfer; Hella Ponsar,,ecas2016.txt
+1,2016,paper,From Institutions to Code: Towards Automated Generation of Smart Contracts,Christopher Frantz; Mariusz Nowostawski,,ecas2016.txt
+2,2017,paper,Error in Self-Stabilizing Spanning-Tree Estimation of Collective State,Yuanqiu Mo; Jacob Beal; Soura Dasgupta,,ecas2017.txt
+2,2017,paper,Model-Driven Engineering of Decentralized Control in Cyber-Physical Systems,Mirko D'Angelo; Mauro Caporuscio; Annalisa Napolitano,,ecas2017.txt
+2,2017,paper,Parameterisation and Optimisation Patterns for MAPE-K Feedback Loops,Verena Klös; Thomas Göthel; Sabine Glesner,,ecas2017.txt
+2,2017,paper,Towards a Domain Specific Language for Engineering Collective Adaptive Systems,Antonio Bucchiarone; Antonio Cicchetti; Martina De Sanctis,,ecas2017.txt
+2,2017,paper,Towards a Foundational API for Resilient Distributed Systems Design,Matteo Francia; Danilo Pianini; Jacob Beal; Mirko Viroli,,ecas2017.txt
+2,2017,paper,The Principled Violation of Policy: Norm Flexibilization in Open Self-Organising Systems,David Burth Kurka; Jeremy Pitt,,ecas2017.txt
+2,2017,paper,RoleDiSCo: A Middleware Architecture and Implementation for Coordinated On-Demand Composition of Smart Service Systems in Decentralized Environments,Markus Wutzler; Thomas Springer; Alexander Schill,,ecas2017.txt
+2,2017,paper,For Flux Sake: The Confluence of Socially- and Biologically-Inspired Computing for Engineering Change in Open Systems,Jeremy Pitt; Emma Hart,,ecas2017.txt
+2,2017,paper,Configuration Management for QoS Adaptation in Multi-Vehicle Cruise Control Systems,Arun Adiththan; Kaliappa Ravindran,,ecas2017.txt
+3,2018,paper,Collective Abstractions and Platforms for Large-Scale Self-Adaptive IoT,Roberto Casadei; Mirko Viroli,,ecas2018.txt
+3,2018,paper,An Aggregate Computing Approach to Self-Stabilizing Leader Election,Yuanqiu Mo; Jacob Beal; Soura Dasgupta,,ecas2018.txt
+3,2018,paper,SA-Chord: A Self-Adaptive P2P Overlay Network,Mirko D'Angelo; Mauro Caporuscio,,ecas2018.txt
+3,2018,paper,Self-Reconfiguration of Shipboard Power Systems,Luca Sabatucci; Massimo Cossentino; Giada De Simone; Salvatore Lopes,,ecas2018.txt
+3,2018,paper,Improved Reverse Mapping for Controlling Swarms by Visual Demonstration,Karan Kumar Budhraja; Tim Oates,,ecas2018.txt
+3,2018,paper,Relevant Expertise Aggregation for Policy Selection in Collective Adaptive Systems,Jeremy Pitt; Rui P. Cardoso; Emma Hart; Josiah Ober,,ecas2018.txt
+4,2019,paper,Evaluating the Impact of Design Constraints on Expected System Performance,Ian Riley; Rose F. Gamble,,ecas2019.txt
+4,2019,paper,Learning and Sharing for Improved k-Coverage in Smart Camera Networks,Arezoo Vejdanparast; Peter R. Lewis,,ecas2019.txt
+4,2019,paper,Security in Collective Adaptive Systems: A Roadmap,Danilo Pianini; Roberto Casadei; Mirko Viroli,,ecas2019.txt
+4,2019,paper,On Context-Orientation in Aggregate Programming,Roberto Casadei; Danilo Pianini; Guido Salvaneschi; Mirko Viroli,,ecas2019.txt
+4,2019,paper,A Framework for Self-Adaptive Dispersal of Computing Services,Aaron Paulos; Soura Dasgupta; Jacob Beal; Yuanqiu Mo; Khoi D. Hoang; Lyles J. Bryan; Partha P. Pal; Richard E. Schantz; Jon Schewe; Ramesh K. Sitaraman; Alexander Wald; Christabel Wayllace; William Yeoh,,ecas2019.txt
+4,2019,paper,Ensemble Programming for Multipotent Systems,Oliver Kosak; Felix Bohn; Felix Keller; Hella Ponsar; Wolfgang Reif,,ecas2019.txt
+4,2019,paper,An Automated Approach to Management of a Collection of Autonomic Systems,Thomas J. Glazier; David Garlan,,ecas2019.txt
+5,2020,paper,Learning to Learn in Collective Adaptive Systems: Mining Design Patterns for Data-driven Reasoning,Mirko D'Angelo; Sona Ghahremani; Simos Gerasimou; Johannes Grohmann; Ingrid Nunes; Sven Tomforde; Evangelos Pournaras,,ecas2020.txt
+5,2020,paper,Improving Collection Dynamics by Monotonic Filtering,Hunza Zainab; Giorgio Audrito; Soura Dasgupta; Jacob Beal,,ecas2020.txt
+5,2020,paper,Language Abstractions and Techniques for Developing Collective Adaptive Systems Using Context-oriented Programming,Nicolás Cardozo; Ivana Dusparic,,ecas2020.txt
+5,2020,paper,Collective Adaptive Systems as Coordination Media: The Case of Tuples in Space-Time,Roberto Casadei; Mirko Viroli; Alessandro Ricci,,ecas2020.txt
+5,2020,paper,Run-time and Collective Adaptation of Gameful Systems,Antonio Bucchiarone; Nelly Bencomo; Enrica Loria; Annapaola Marconi; Antonio Cicchetti,,ecas2020.txt
+6,2021,paper,A Logic-based Multiagent Product Configuration Model,Emad Eldeen Elakehal; Joost Vennekens,,ecas2021.txt
+6,2021,paper,Combining Central Control with Collective Adaptive Systems,Christian Kröher; Klaus Schmid; Simon Paasche; Christian Sauer,,ecas2021.txt
+6,2021,paper,Distributed Constraint Optimization for Task Allocation in Self-Adaptive Manufacturing Systems,Joseph Hirsch; Martin Neumayer; Hella Ponsar; Oliver Kosak; Wolfgang Reif,,ecas2021.txt
+6,2021,paper,Effect of Monotonic Filtering on Graph Collection Dynamics,Hunza Zainab; Giorgio Audrito; Soura Dasgupta; Jacob Beal,,ecas2021.txt
+6,2021,paper,Employing Stochastic Multiplayer Games to Support Self-Organization over Ad Hoc Networks,Ian Riley; Rose F. Gamble,,ecas2021.txt
+6,2021,paper,Fostering resilient execution of multi-agent plans through self-organisation,Giorgio Audrito; Roberto Casadei; Gianluca Torta,,ecas2021.txt
+6,2021,paper,Interactive Methodology to Iteratively Add Functionality to Swarm Programs,Daniel Palmer; Ryan Houghtaling; Marc Kirschenbaum; Morgan Might,,ecas2021.txt
+6,2021,paper,Performance Comparison of Simple Reflex Agents Using Stigmergy with Model-Based Agents in Self-Organizing Transportation,Sebastian Schmid; Daniel Schraudner; Andreas Harth,,ecas2021.txt
+6,2021,paper,Towards Pulverised Architectures for Collective Adaptive Systems through Multi-Tier Programming,Gianluca Aguzzi; Roberto Casadei; Danilo Pianini; Guido Salvaneschi; Mirko Viroli,,ecas2021.txt
+6,2021,paper,Work With What You've Got: An Approach for Resource-Driven Adaptation,Paul A. Akiki; Andrea Zisman; Amel Bennaceur,,ecas2021.txt
+7,2022,keynote,Autonomy and Ethics of Decisions: a user-driven perspective,Paola Inverardi,,ecas2022.txt
+7,2022,paper,Engineering Collective Adaptive Systems with CASSim,Ian Riley; Rose F. Gamble,,ecas2022.txt
+7,2022,paper,YODA: Yet anOther agent Description lAnguage,Nicola Del Giudice; Michele Loreti,,ecas2022.txt
