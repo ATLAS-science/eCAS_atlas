@@ -1,0 +1,14 @@
+# eCAS 2021 (6th eCAS), held with ACSOS (ICAC) 2021
+# source: dblp (conf/acsos) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+A Logic-based Multiagent Product Configuration Model | Emad Eldeen Elakehal {Emad Eldeen Elakehal Dblpjcxbafac}; Joost Vennekens {Joost Vennekens Dblpabxfhah}
+Combining Central Control with Collective Adaptive Systems | Christian Kröher {Christian Kröher Dblphhxjjij}; Klaus Schmid {Klaus Schmid Dblpcjxdba}; Simon Paasche {Simon Paasche Dblpdahxehhg}; Christian Sauer {Christian Sauer Dblpdahxeidg}
+Distributed Constraint Optimization for Task Allocation in Self-Adaptive Manufacturing Systems | Joseph Hirsch {Joseph Hirsch Dblpchhxadae}; Martin Neumayer {Martin Neumayer Dblpchhxacjc}; Hella Ponsar {Hella Ponsar Dblpcccxaeea}; Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+Effect of Monotonic Filtering on Graph Collection Dynamics | Hunza Zainab {Hunza Zainab Dblpchhxacjh}; Giorgio Audrito {Giorgio Audrito Dblpbdfxgdag}; Soura Dasgupta {Soura Dasgupta Dblpafxgdhd}; Jacob Beal {Jacob Beal Dblpecxbjfd}
+Employing Stochastic Multiplayer Games to Support Self-Organization over Ad Hoc Networks | Ian Riley {Ian Riley Dblpbjdxbafa}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Fostering resilient execution of multi-agent plans through self-organisation | Giorgio Audrito {Giorgio Audrito Dblpbdfxgdag}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Gianluca Torta {Gianluca Torta Dblpebxdiaa}
+Interactive Methodology to Iteratively Add Functionality to Swarm Programs | Daniel Palmer {Daniel Palmer Dblpccdxiaie}; Ryan Houghtaling {Ryan Houghtaling Dblpdahxegbi}; Marc Kirschenbaum {Marc Kirschenbaum Dblphbxedag}; Morgan Might {Morgan Might Dblpdahxehfe}
+Performance Comparison of Simple Reflex Agents Using Stigmergy with Model-Based Agents in Self-Organizing Transportation | Sebastian Schmid {Sebastian Schmid Dblpggxbagcjyb}; Daniel Schraudner {Daniel Schraudner Dblpchixcejb}; Andreas Harth {Andreas Harth Dblphxandreasharth}
+Towards Pulverised Architectures for Collective Adaptive Systems through Multi-Tier Programming | Gianluca Aguzzi {Gianluca Aguzzi Dblpcjexedbe}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+Work With What You've Got: An Approach for Resource-Driven Adaptation | Paul A. Akiki {Paul A. Akiki Dblpfaxbaeii}; Andrea Zisman {Andrea Zisman Dblpjbxdidf}; Amel Bennaceur {Amel Bennaceur Dblpeixcagi}

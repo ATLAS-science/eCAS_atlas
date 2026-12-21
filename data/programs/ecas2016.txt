@@ -1,0 +1,12 @@
+# eCAS 2016 (1st eCAS), held with SASO 2016
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Adaptive Task Reallocation for Airborne Sensor Sharing | Jacob Beal {Jacob Beal Dblpecxbjfd}; Kyle Usbeck {Kyle Usbeck Dblpbaxfacb}; Joseph P. Loyall {Joseph P. Loyall Dblpcaxdcgb}; Mason Rowe {Mason Rowe Dblpbjjxdjce}; James M. Metzler {James M. Metzler Dblpcdxfgdf}
+Voices of Justice: Finding Consensus in the Multitude of Claims | David Burth Kurka {David Burth Kurka Dblpbgcxaaeh}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Self-Organising Error Detection and Correction in Open Multi-agent Systems | Mark Zolotas {Mark Zolotas Dblpbjjxdigi}; Jeremy Pitt {Jeremy Pitt Dblppxjeremyvpitt}
+Combining Self-Organisation and Autonomic Computing in CASs with Aggregate-MAPE | Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Jacob Beal {Jacob Beal Dblpecxbjfd}
+Run-Time Management of Computation Domains in Field Calculus | Giorgio Audrito {Giorgio Audrito Dblpbdfxgdag}; Ferruccio Damiani {Ferruccio Damiani Dblpbjxehec}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}
+F-Calculus: A Universal Programming Language of Self-Stabilizing Computational Fields | Yuichi Nishiwaki {Yuichi Nishiwaki Dblpbjjxdjda}
+Towards Self-Organizing Swarms of Reconfigurable Self-Aware Robots | Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Constantin Wanninger {Constantin Wanninger Dblpbjjxdjdf}; Andreas Angerer {Andreas Angerer Dblpjgxcji}; Alwin Hoffmann {Alwin Hoffmann Dblpfcxgdie}; Alexander Schiendorfer {Alexander Schiendorfer Dblpbdixagei}; Hella Seebach {Hella Ponsar Dblpcccxaeea}
+From Institutions to Code: Towards Automated Generation of Smart Contracts | Christopher Frantz {Christopher Frantz Dblpffxbaegc}; Mariusz Nowostawski {Mariusz Nowostawski Dblpdhxfafj}

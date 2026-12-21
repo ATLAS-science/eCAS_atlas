@@ -1,0 +1,9 @@
+# eCAS 2020 (5th eCAS), held with ACSOS (ICAC) 2020
+# source: dblp (conf/acsos) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Learning to Learn in Collective Adaptive Systems: Mining Design Patterns for Data-driven Reasoning | Mirko D'Angelo {Mirko D'Angelo Dblpbghxgajd}; Sona Ghahremani {Sona Ghahremani Dblpbjbxdbhb}; Simos Gerasimou {Simos Gerasimou Dblpbbhxgbec}; Johannes Grohmann {Johannes Grohmann Dblpcaexdidf}; Ingrid Nunes {Ingrid Nunes Dblpeixfdfc}; Sven Tomforde {Sven Tomforde Dblpfixdiab}; Evangelos Pournaras {Evangelos Pournaras Dblpdcxdhff}
+Improving Collection Dynamics by Monotonic Filtering | Hunza Zainab {Hunza Zainab Dblpchhxacjh}; Giorgio Audrito {Giorgio Audrito Dblpbdfxgdag}; Soura Dasgupta {Soura Dasgupta Dblpafxgdhd}; Jacob Beal {Jacob Beal Dblpecxbjfd}
+Language Abstractions and Techniques for Developing Collective Adaptive Systems Using Context-oriented Programming | Nicolás Cardozo {Nicolás Cardozo Dblpfhxjbha}; Ivana Dusparic {Ivana Dusparic Dblphhxhcd}
+Collective Adaptive Systems as Coordination Media: The Case of Tuples in Space-Time | Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}; Alessandro Ricci {Alessandro Ricci Dblpcgxghbi}
+Run-time and Collective Adaptation of Gameful Systems | Antonio Bucchiarone {Antonio Bucchiarone Dblphixgbg}; Nelly Bencomo {Nelly Bencomo Dblpjgxggih}; Enrica Loria {Enrica Loria Dblpccixfjjh}; Annapaola Marconi {Annapaola Marconi Dblpiexeaed}; Antonio Cicchetti {Antonio Cicchetti Dblpcixceff}

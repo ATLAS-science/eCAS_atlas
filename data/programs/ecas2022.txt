@@ -1,0 +1,7 @@
+# eCAS 2022 (7th eCAS), held with ACSOS (ICAC) 2022
+# source: https://sissy.telecom-paristech.fr/2022/program.htm; dblp (conf/acsos) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+@keynote Autonomy and Ethics of Decisions: a user-driven perspective | Paola Inverardi {Paola Inverardi Dblpixpaolainverardi}
+Engineering Collective Adaptive Systems with CASSim | Ian Riley {Ian Riley Dblpbjdxbafa}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+YODA: Yet anOther agent Description lAnguage | Nicola Del Giudice {Nicola Del Giudice Dblpccbxcibdyc}; Michele Loreti {Michele Loreti Dblplxmicheleloreti}

@@ -1,0 +1,11 @@
+# eCAS 2019 (4th eCAS), held with ACSOS (ICAC) 2019
+# source: dblp (conf/saso) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-03, read 2026-12-21.
+# GAP: no sessions or session chairs yet.
+Evaluating the Impact of Design Constraints on Expected System Performance | Ian Riley {Ian Riley Dblpbjdxbafa}; Rose F. Gamble {Rose F. Gamble Dblpcfxcbjd}
+Learning and Sharing for Improved k-Coverage in Smart Camera Networks | Arezoo Vejdanparast {Arezoo Vejdanparast Dblpbccxaedf}; Peter R. Lewis {Peter R. Lewis Dblpcexeeia}
+Security in Collective Adaptive Systems: A Roadmap | Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+On Context-Orientation in Aggregate Programming | Roberto Casadei {Roberto Casadei Dblpbidxfbfj}; Danilo Pianini {Danilo Pianini Dblpdfxjaie}; Guido Salvaneschi {Guido Salvaneschi Dblpbexhjbf}; Mirko Viroli {Mirko Viroli Dblpvxmirkoviroli}
+A Framework for Self-Adaptive Dispersal of Computing Services | Aaron Paulos {Aaron Paulos Dblphhxjhbe}; Soura Dasgupta {Soura Dasgupta Dblpafxgdhd}; Jacob Beal {Jacob Beal Dblpecxbjfd}; Yuanqiu Mo {Yuanqiu Mo Dblpcahxdeig}; Khoi D. Hoang {Khoi D. Hoang Dblpbiaxbead}; Lyles J. Bryan {Lyles J. Bryan Dblpadxehgc}; Partha P. Pal {Partha P. Pal Dblppxparthapratimpal}; Richard E. Schantz {Richard E. Schantz Dblpejxgbh}; Jon Schewe {Jon Schewe Dblpbhixhheb}; Ramesh K. Sitaraman {Ramesh K. Sitaraman Dblpsxrameshksitaraman}; Alexander Wald {Alexander Wald Dblpcegxjfdf}; Christabel Wayllace {Christabel Wayllace Dblpbidxajgf}; William Yeoh {William Yeoh Dblpjhxecidyb}
+Ensemble Programming for Multipotent Systems | Oliver Kosak {Oliver Kosak Dblpbhaxdfdg}; Felix Bohn {Felix Bohn Dblpcegxjffb}; Felix Keller {Felix Keller Dblpcegxjffg}; Hella Ponsar {Hella Ponsar Dblpcccxaeea}; Wolfgang Reif {Wolfgang Reif Dblprxwolfgangreif}
+An Automated Approach to Management of a Collection of Autonomic Systems | Thomas J. Glazier {Thomas J. Glazier Dblpbgcxbeed}; David Garlan {David Garlan Dblpabxccab}
