@@ -1,6 +1,6 @@
 # eCAS Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/eCAS_atlas/**
+**Open the atlas: https://atlas-science.github.io/eCAS_atlas/**
 
 A map of the people of **eCAS, the International Workshop on Engineering Collective Adaptive Systems**: a workshop on building large groups of devices, robots or people that adapt together.
 
