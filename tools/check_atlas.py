@@ -12,7 +12,7 @@ It stops with a clear message at the first kind of problem it finds:
 import re
 import sys
 
-from atlas_lib import CONFIDENCE, DATA, PROGRAMS, config, load_yaml, name_key, parse_program, workshops
+from atlas_lib import CONFIDENCE, DATA, PROGRAMS, WORK_KINDS, config, load_yaml, name_key, parse_program, workshops
 
 problems = []
 
@@ -56,7 +56,7 @@ def check_programs(named):
         except ValueError as e:
             bad(str(e))
             continue
-        if not any(it["kind"] in ("paper", "poster") for it in items):
+        if not any(it["kind"] in WORK_KINDS for it in items):
             # a year whose papers are lost may keep only its talks, if the file says so in a "# GAP:" line
             known_gap = "# GAP:" in path.read_text(encoding="utf-8")
             if not (known_gap and any(it["kind"] != "session" for it in items)):
